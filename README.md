@@ -1,8 +1,12 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/card-dark-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/card-light-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/card-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/card-light-still.svg">
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/card-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/card-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img src="assets/card-light.svg" width="100%" alt="Saleh Abd Elrahman. Researcher at IE CyPhy Life, AI developer at Deanna Labs, CS and AI graduate from IE University. The drawing shows a sensor glove directing five small robots as they change formation.">
+  <img src="assets/card-light.svg" width="100%" alt="Saleh Abd Elrahman. Researcher at IE CyPhy Life, AI developer at Deanna Labs, CS and AI graduate from IE University. The drawing looks over a gloved hand at five small robots that respond to its gestures: open hand to drive, point to select, fist for a formation, two fingers to patrol.">
 </picture>
 
 I build things that sit between software and the physical world: robot swarms, wearables, drones, and the web apps around them.
