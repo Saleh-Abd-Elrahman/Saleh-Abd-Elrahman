@@ -1,14 +1,13 @@
-# Hi, I'm Saleh
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/card-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/card-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" width="100%" alt="Saleh Abd Elrahman. Researcher at IE CyPhy Life, AI developer at Deanna Labs, CS and AI graduate from IE University. The drawing shows a sensor glove directing five small robots as they change formation.">
+</picture>
 
 I build things that sit between software and the physical world: robot swarms, wearables, drones, and the web apps around them.
 
-Researcher at **IE CyPhy Life**, AI developer at **Deanna Labs**, CS & AI graduate from **IE University**.
-
-## What I'm working on
-
-**H.E.R.M.E.S**: a wearable system for commanding robotic swarms. Gloves read your hand gestures to direct the swarm, and a haptic vibrational vest lets you feel the swarm state. ESP32 firmware, ROS 2, OptiTrack. The first version ran in a lab user study, and v2 is in the works.
-
-## Projects
+Right now that's **H.E.R.M.E.S**, a wearable system for commanding robotic swarms. Gloves read your hand gestures to direct the swarm, and a haptic vibrational vest lets you feel the swarm state.
 
 | Project | What it is | Built with |
 |---|---|---|
@@ -16,11 +15,5 @@ Researcher at **IE CyPhy Life**, AI developer at **Deanna Labs**, CS & AI gradua
 | [CyPhy Life lab in 3D](https://showcase.cyphy.life) ([code](https://github.com/Saleh-Abd-Elrahman/cyphy-life-3d)) | A research lab as an interactive 3D line drawing: click a robot, open its project | TypeScript, three.js |
 | [ROSbot puck sorter](https://github.com/Saleh-Abd-Elrahman/rosbot-puck-sorter) | A mobile robot that sorts coloured pucks to ArUco markers | Python, ROS 2, OpenCV |
 | [HideAway++](https://github.com/Saleh-Abd-Elrahman/Stego_CPP_Group) | Hides encrypted messages inside images (team project) | C++ |
-
-## Tools I use most
-
-**Robotics:** ROS 2, ESP32, Isaac Sim, OptiTrack, OpenCV
-**Hardware:** Fusion 360, PCB design, 3D printing
-**Software:** Python, C++, TypeScript, Next.js, three.js
 
 Always happy to talk robotics, haptics and teleoperation: [LinkedIn](https://www.linkedin.com/in/saleh-abd-elrahman/)
